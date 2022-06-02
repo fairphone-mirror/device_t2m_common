@@ -1,0 +1,4 @@
+allow e2fs vendor_oempersist_block_device:blk_file rw_file_perms;
+allowxperm e2fs vendor_oempersist_block_device:blk_file ioctl {
+  BLKSECDISCARD BLKDISCARD BLKPBSZGET BLKDISCARDZEROES BLKROGET
+};
