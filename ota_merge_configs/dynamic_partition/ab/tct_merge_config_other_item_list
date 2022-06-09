@@ -1,0 +1,12 @@
+META/*
+IMAGES/*.map
+BOOT/*
+DATA/*
+ODM/*
+OTA/android-info.txt
+PREBUILT_IMAGES/*
+RADIO/*
+RECOVERY/*
+VENDOR/*.prop
+VENDOR/etc/vintf/*
+VENDOR_BOOT/*
