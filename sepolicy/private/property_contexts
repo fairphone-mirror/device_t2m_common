@@ -1,2 +1,4 @@
 persist.ril.                    u:object_r:radio_prop:s0
+#add for camera about pkgname prop
+vendor.debug.camera.pkgname     u:object_r:debug_prop:s0 exact string
 
