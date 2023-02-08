@@ -1,0 +1,24 @@
+type tctmmi_app, domain;
+
+#unix_socket_connect(tctmmi_app, tctd, tctd);
+allow tctmmi_app tctd:unix_stream_socket { connectto };
+
+allow tctmmi_app tctd_socket:sock_file { write };
+
+allow tctmmi_app vendor_hal_perf_hwservice:hwservice_manager { find };
+allow tctmmi_app mediametrics_service:service_manager { find };
+
+allow tctmmi_app vendor_hal_perf_default:binder { call };
+set_prop(tctmmi_app, vendor_camera_prop);
+set_prop(tctmmi_app, vendor_sensors_prop)
+set_prop(tctmmi_app, vendor_audio_prop)
+#allow tctmmi_app vendor_hal_qspmhal_default:binder { call };
+allow tctmmi_app vendor_persist_sensors_file:dir { search };
+allow tctmmi_app vendor_persist_sensors_file:file rw_file_perms;
+allow tctmmi_app t2m_serial_device:chr_file { ioctl open read write };
+
+#MMITest for SmartPA X1-1413
+allow tctmmi_app vendor_audio_device:chr_file { read write open };
+allow tctmmi_app vendor_persist_aw_cali_file:dir search;
+allow tctmmi_app vendor_persist_aw_cali_file:file { read write open };
+

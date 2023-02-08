@@ -1,0 +1,6 @@
+# Common
+type vendor_t2m_info_prop, property_type;
+type vendor_t2m_prop, property_type;
+
+# Spectralink
+type vendor_spectralink_prop, property_type;

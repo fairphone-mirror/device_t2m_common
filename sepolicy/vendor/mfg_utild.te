@@ -1,0 +1,22 @@
+
+#To allow access to usb present
+allow mfg_utild vendor_sysfs_usb_supply:dir search;
+allow mfg_utild vendor_sysfs_usb_supply:file r_file_perms;
+
+# Access qmi service
+allow mfg_utild self:socket create_socket_perms;
+allowxperm mfg_utild self:socket ioctl msm_sock_ipc_ioctls;
+
+allow mfg_utild vendor_radio_prop:file read;
+
+allow mfg_utild vendor_bluetooth_prop:file { read map getattr open };
+get_prop(mfg_utild, vendor_default_prop)
+get_prop(mfg_utild, vendor_t2m_prop)
+allow mfg_utild self:qipcrtr_socket { create write read getattr setopt };
+allow mfg_utild vendor_sysfs_battery_supply:dir search;
+allow mfg_utild vendor_sysfs_battery_supply:file rw_file_perms;
+allow mfg_utild vendor_radio_prop:file { map getattr open };
+#allow mfg_utild sysfs_sdcard_slot:dir search;
+#allow mfg_utild sysfs_sdcard_slot:file { read getattr open };
+
+
