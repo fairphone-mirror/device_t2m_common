@@ -1,0 +1,6 @@
+(typeattributeset  mfg_utild_30_0 (mfg_utild))
+(expandtypeattribute (mfg_utild_30_0) true)
+(typeattributeset  vendor_t2m_info_prop_30_0 (vendor_t2m_info_prop))
+(expandtypeattribute (vendor_t2m_info_prop_30_0) true)
+(typeattributeset  vendor_t2m_prop_30_0 (vendor_t2m_prop))
+(expandtypeattribute (vendor_t2m_prop_30_0) true)
