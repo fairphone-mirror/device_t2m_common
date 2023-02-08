@@ -1,0 +1,2 @@
+allow vendor_init vendor_default_prop:property_service set;
+
