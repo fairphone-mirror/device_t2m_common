@@ -5,6 +5,12 @@ PRODUCT_PROPERTY_OVERRIDES += dev.tct.MMITest=true
 endif
 #-
 
+#+set default usb config(9091), liquan.zhou.t2m, 20230209.
+ifneq ($(TARGET_BUILD_VARIANT),user)
+PRODUCT_PROPERTY_OVERRIDES += persist.vendor.usb.config=diag,serial_cdev,rmnet,adb
+endif
+#-set default usb config(9091), liquan.zhou.t2m, 20230209.
+
 #TCTD. liquan.zhou.t2m. 20220803
 PRODUCT_PACKAGES += tctd mm-audio-ftm
 PRODUCT_PACKAGES += tct_diag_service
