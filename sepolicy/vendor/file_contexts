@@ -50,3 +50,8 @@
 # MMITest ble
 /dev/ttyHS1         u:object_r:t2m_serial_device:s0
 
+# ------------------- focal fingerprint begin -------------------
+/dev/focaltech_fp                     u:object_r:ff_device:s0
+/data/vendor/focaltech(/.*)?          u:object_r:ff_data_file:s0
+# ------------------- focal fingerprint end ---------------------
+
