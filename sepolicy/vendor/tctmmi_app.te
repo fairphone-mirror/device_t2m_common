@@ -22,3 +22,6 @@ allow tctmmi_app vendor_audio_device:chr_file { read write open };
 allow tctmmi_app vendor_persist_aw_cali_file:dir { search write add_name };
 allow tctmmi_app vendor_persist_aw_cali_file:file { create read write open };
 
+
+allow tctmmi_app vendor_sysfs_battery_supply:dir { search };
+

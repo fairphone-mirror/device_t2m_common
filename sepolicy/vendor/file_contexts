@@ -55,3 +55,6 @@
 /data/vendor/focaltech(/.*)?          u:object_r:ff_data_file:s0
 # ------------------- focal fingerprint end ---------------------
 
+#for mmitest node
+/sys/devices/platform/goodix_ts\.0/chip_info u:object_r:vendor_tct_mmitest_sysfs:s0
+
