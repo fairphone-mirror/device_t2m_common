@@ -1,0 +1,7 @@
+#MMITest server need
+allow system_server vendor_sysfs_usb_supply:dir { search };
+allow system_server vendor_sysfs_usb_supply:file { read open getattr };
+allow system_server vendor_sysfs_battery_supply:file { rw_file_perms };
+allow system_server vendor_tct_mmitest_sysfs:dir { search };
+allow system_server vendor_tct_mmitest_sysfs:file { read getattr open write };
+allow system_server vendor_tct_mmitest_sysfs:file { rw_file_perms };

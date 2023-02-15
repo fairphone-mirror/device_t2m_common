@@ -10,3 +10,6 @@ type vendor_sysfs_t2m_hotswap, fs_type, sysfs_type;
 #tp double_tap
 type vendor_proc_t2m_tp, fs_type, proc_type;
 
+#mmitest need
+type vendor_tct_mmitest_sysfs,proc_type, fs_type, sysfs_type, mlstrustedobject;
+
