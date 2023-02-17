@@ -50,12 +50,6 @@
 # MMITest ble
 /dev/ttyHS1         u:object_r:t2m_serial_device:s0
 
-<<<<<<< HEAD
-# ------------------- focal fingerprint begin -------------------
-/dev/focaltech_fp                     u:object_r:ff_device:s0
-/data/vendor/focaltech(/.*)?          u:object_r:ff_data_file:s0
-# ------------------- focal fingerprint end ---------------------
-
 #for mmitest node
 /sys/devices/platform/goodix_ts\.0/chip_info u:object_r:vendor_tct_mmitest_sysfs:s0
 
