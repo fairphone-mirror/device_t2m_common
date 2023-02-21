@@ -51,5 +51,5 @@
 /dev/ttyHS1         u:object_r:t2m_serial_device:s0
 
 #for mmitest node
-/sys/devices/platform/goodix_ts\.0/chip_info u:object_r:vendor_tct_mmitest_sysfs:s0
+/sys/class/npi_down_status/status    u:object_r:vendor_tct_mmitest_sysfs:s0
 
