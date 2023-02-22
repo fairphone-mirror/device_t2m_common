@@ -17,6 +17,7 @@ PRODUCT_PACKAGES += tct_diag_service
 PRODUCT_PACKAGES += diag_client
 PRODUCT_PACKAGES += ftycmd genkb
 PRODUCT_PACKAGES += tdc
+PRODUCT_PACKAGES += trace_util
 
 
 include device/t2m/common/sepolicy/SEPolicy_target.mk
