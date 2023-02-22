@@ -1,0 +1,2 @@
+# TP
+genfscon sysfs /devices/platform/goodix_ts.0/chip_info                               u:object_r:vendor_tct_mmitest_sysfs:s0
