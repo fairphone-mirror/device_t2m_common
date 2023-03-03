@@ -19,6 +19,15 @@ PRODUCT_PACKAGES += ftycmd genkb
 PRODUCT_PACKAGES += tdc
 PRODUCT_PACKAGES += trace_util
 
+ifeq ($(TARGET_BUILD_MMITEST),true)
+PRODUCT_PACKAGES += Robust \
+     robustd \
+     memtester \
+     libwifi_robust_jni \
+     libwifitestmodejni \
+     TctWlanTestMode
+endif
+
 
 include device/t2m/common/sepolicy/SEPolicy_target.mk
 include vendor/tct/source/system/fingerprint/focaltech/sepolicy.mk

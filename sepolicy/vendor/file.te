@@ -13,3 +13,6 @@ type vendor_proc_t2m_tp, fs_type, proc_type;
 #mmitest need
 type vendor_tct_mmitest_sysfs,proc_type, fs_type, sysfs_type, mlstrustedobject;
 
+#Robust
+type robustd_socket, file_type;
+
