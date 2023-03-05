@@ -12,3 +12,7 @@ ro.vendor.t2m.cu_ref  u:object_r:vendor_t2m_info_prop:s0
 #board id information. liquan.zhou.t2m. 20220930
 ro.vendor.hw_version            u:object_r:vendor_t2m_info_prop:s0
 
+#Phone timer: From the first user start-up of the phone. liquan.zhou.t2m. 20230806
+persist.sys.tct.tft.date            u:object_r:tft_prop:s0
+sys.t2m.tft            u:object_r:tft_prop:s0
+
