@@ -33,7 +33,7 @@ BOARD_PLAT_PRIVATE_SEPOLICY_DIR += \
 PRODUCT_PUBLIC_SEPOLICY_DIRS += \
 	device/t2m/common/sepolicy/product/public
 
-PRODUCT_PRIVATE_POLICY += \
+PRODUCT_PRIVATE_SEPOLICY_DIRS += \
 	device/t2m/common/sepolicy/product/private
  
 #### sepolicy in /vendor
