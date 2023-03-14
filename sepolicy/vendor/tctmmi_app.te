@@ -25,3 +25,6 @@ allow tctmmi_app vendor_persist_aw_cali_file:file { create read write open };
 
 allow tctmmi_app vendor_sysfs_battery_supply:dir { search };
 
+allow tctmmi_app hal_fingerprint_default:binder { call };
+allow tctmmi_app ff_hwservice:hwservice_manager { find };
+
