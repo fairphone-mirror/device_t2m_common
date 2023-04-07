@@ -5,3 +5,7 @@ vendor.sensors.pressure.data           u:object_r:vendor_sensors_prop:s0
 persist.vendor.sensors.calset   u:object_r:vendor_sensors_prop:s0
 vendor.sensors.caldata   u:object_r:vendor_sensors_prop:s0
 
+#RGBSensor
+persist.vendor.sensors.back.calset  u:object_r:vendor_sensors_prop:s0
+vendor.sensors.back.caldata   u:object_r:vendor_sensors_prop:s0
+
