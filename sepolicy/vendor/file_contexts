@@ -59,4 +59,7 @@
 /(system_ext|system/system_ext)/bin/robustd                  u:object_r:robustd_exec:s0
 /dev/socket/robustd(/.*)?            u:object_r:robustd_socket:s0
 
+# MMITest tpRawdata
+/dev/gtp_tools         u:object_r:t2m_serial_device:s0
+
 
