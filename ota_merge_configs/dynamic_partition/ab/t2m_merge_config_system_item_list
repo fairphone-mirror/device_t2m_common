@@ -1,0 +1,15 @@
+IMAGES/*.map
+META/apexkeys.txt
+META/apkcerts.txt
+META/filesystem_config.txt
+META/root_filesystem_config.txt
+META/system_manifest.xml
+META/system_matrix.xml
+META/update_engine_config.txt
+PRODUCT/*.prop
+PRODUCT/etc/vintf/*
+ROOT/*
+SYSTEM/*.prop
+SYSTEM/etc/vintf/*
+SYSTEM_EXT/*.prop
+SYSTEM_EXT/etc/vintf/*
