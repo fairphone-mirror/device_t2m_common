@@ -16,3 +16,6 @@ type vendor_tct_mmitest_sysfs,proc_type, fs_type, sysfs_type, mlstrustedobject;
 #Robust
 type robustd_socket, file_type;
 
+#battery
+type vendor_sysfs_batteryh, fs_type, sysfs_type, mlstrustedobject;
+
