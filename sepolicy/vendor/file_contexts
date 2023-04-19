@@ -64,3 +64,6 @@
 
 /sys/class/qcom-battery/soh                  u:object_r:vendor_sysfs_batteryh:s0
 
+#write deviceInfo
+/vendor/bin/trace_util                 u:object_r:tctd_exec:s0
+
