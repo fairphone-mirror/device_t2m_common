@@ -19,3 +19,6 @@ type robustd_socket, file_type;
 #battery
 type vendor_sysfs_batteryh, fs_type, sysfs_type, mlstrustedobject;
 
+#double tap gesture
+type vendor_sysfs_double_tap, fs_type, sysfs_type, mlstrustedobject;
+
