@@ -19,6 +19,12 @@ PRODUCT_PACKAGES += ftycmd genkb
 PRODUCT_PACKAGES += tdc
 PRODUCT_PACKAGES += trace_util
 
+# FP5-787. Define screen density. The UI size of Recovery depends on it. liquan.zhou.t2m. 20230110
+TARGET_SCREEN_DENSITY := xxxhdpi
+
+# FP5-787. The text of the guidance message is not completely in Recovery mode. liquan.zhou.t2m. 20230110
+TARGET_RECOVERY_UI_MARGIN_HEIGHT := 100
+
 ifeq ($(TARGET_BUILD_MMITEST),true)
 PRODUCT_PACKAGES += Robust \
      robustd \
