@@ -36,5 +36,5 @@ endif
 
 
 include device/t2m/common/sepolicy/SEPolicy_target.mk
-include vendor/tct/source/system/fingerprint/focaltech/sepolicy.mk
+include vendor/fingerprint/focaltech/sepolicy.mk
 
