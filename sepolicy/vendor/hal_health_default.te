@@ -1,0 +1,2 @@
+allow hal_health_default vendor_sysfs_graphics:dir search;
+allow hal_health_default vendor_sysfs_graphics:file {read open getattr};
