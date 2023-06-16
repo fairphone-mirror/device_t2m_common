@@ -17,4 +17,4 @@ persist.sys.tct.tft.date            u:object_r:tft_prop:s0
 sys.t2m.tft            u:object_r:tft_prop:s0
 
 persist.sys.is_first_boot            u:object_r:tft_prop:s0
-
+persist.sys.charge_mode            u:object_r:tft_prop:s0
