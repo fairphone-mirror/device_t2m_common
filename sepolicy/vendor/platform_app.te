@@ -1,1 +1,2 @@
 allow platform_app t2m_serial_device:chr_file { ioctl open read write };
+set_prop(platform_app, system_prop)
