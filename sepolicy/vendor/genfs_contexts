@@ -3,3 +3,6 @@ genfscon sysfs /devices/platform/goodix_ts.0/chip_info                          
 
 #vibrator
 genfscon sysfs /devices/platform/soc/984000.i2c/i2c-0/0-005a/leds/vibrator_1         u:object_r:sysfs_leds:s0
+
+#double tap gesture
+genfscon sysfs /sys/devices/platform/goodix_ts.0/gesture/double_en         u:object_r:vendor_sysfs_double_tap:s0
