@@ -8,4 +8,7 @@ T2M_DISABLE_RAMDUMP := true
 
 endif
 
-
+ifeq ($(TARGET_BUILD_VARIANT),user)
+#FP5-1198. Disable ramdump on user releases for MP. liquan.zhou.t2m. 20230621.
+T2M_DISABLE_RAMDUMP := true
+endif
