@@ -11,11 +11,6 @@ PRODUCT_PROPERTY_OVERRIDES += persist.vendor.usb.config=diag,serial_cdev,rmnet,a
 endif
 #-set default usb config(9091), liquan.zhou.t2m, 20230209.
 
-ifeq ($(TARGET_BUILD_VARIANT),user)
-#FP5-1198. disable subsystem ramdump. liquan.zhou.t2m. 20230621.
-PRODUCT_PROPERTY_OVERRIDES += persist.vendor.ssr.restart_level=ALL_ENABLE
-endif
-
 #TCTD. liquan.zhou.t2m. 20220803
 PRODUCT_PACKAGES += tctd mm-audio-ftm
 PRODUCT_PACKAGES += tct_diag_service
