@@ -1,2 +1,4 @@
 set_prop(init, vendor_t2m_prop)
 set_prop(vendor_init, vendor_t2m_prop)
+get_prop(vendor_init, shell_prop)
+set_prop(vendor_init, vendor_ssr_prop)
