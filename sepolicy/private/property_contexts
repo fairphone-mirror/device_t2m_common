@@ -2,3 +2,6 @@ persist.ril.                    u:object_r:radio_prop:s0
 #add for camera about pkgname prop
 vendor.debug.camera.pkgname     u:object_r:debug_prop:s0 exact string
 
+#ADD debug property from ramdump or other feature
+persist.sys.t2m.debug.         u:object_r:debug_prop:s0
+
