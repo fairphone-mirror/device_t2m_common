@@ -5,11 +5,14 @@ PRODUCT_PROPERTY_OVERRIDES += dev.tct.MMITest=true
 endif
 #-
 
+# Modify Begin by shaopan.tang 2023-11-28 FP5U-38 remove rmmet as it will block cetificate test or data call service
+# please use hidden code *#*#2325#*#* to enable rmnet
 #+set default usb config(9091), liquan.zhou.t2m, 20230209.
 ifneq ($(TARGET_BUILD_VARIANT),user)
-PRODUCT_PROPERTY_OVERRIDES += persist.vendor.usb.config=diag,serial_cdev,rmnet,adb
+PRODUCT_PROPERTY_OVERRIDES += persist.vendor.usb.config=diag,serial_cdev,serial_cdev_nmea,adb
 endif
 #-set default usb config(9091), liquan.zhou.t2m, 20230209.
+# Modify End by shaopan.tang
 
 #TCTD. liquan.zhou.t2m. 20220803
 PRODUCT_PACKAGES += tctd mm-audio-ftm
