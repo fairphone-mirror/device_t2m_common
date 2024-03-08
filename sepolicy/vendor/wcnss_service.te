@@ -1,0 +1,2 @@
+allow vendor_wcnss_service fuse:dir {search write add_name create read setattr open};
+allow vendor_wcnss_service fuse:file {create read append open setattr getattr}; 
