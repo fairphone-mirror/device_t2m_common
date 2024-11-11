@@ -1,0 +1,4 @@
+#+ Common
+get_prop(shell, vendor_t2m_info_prop)
+#- Common
+

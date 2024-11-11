@@ -1,0 +1,22 @@
+#+ Common
+vendor.tinfo.                          u:object_r:vendor_t2m_info_prop:s0
+vendor.t2m. 			       u:object_r:vendor_t2m_prop:s0
+ro.vendor.t2m.                         u:object_r:vendor_t2m_prop:s0
+persist.vendor.t2m.                    u:object_r:vendor_t2m_prop:s0
+vendor.tct. 			       u:object_r:vendor_t2m_prop:s0
+ro.vendor.tct.                         u:object_r:vendor_t2m_prop:s0
+persist.vendor.tct.                    u:object_r:vendor_t2m_prop:s0
+ro.vendor.t2m.cu_ref  u:object_r:vendor_t2m_info_prop:s0
+#- Common
+
+#board id information. liquan.zhou.t2m. 20220930
+ro.vendor.hw_version            u:object_r:vendor_t2m_info_prop:s0
+
+#Phone timer: From the first user start-up of the phone. liquan.zhou.t2m. 20230806
+persist.sys.tct.tft.date            u:object_r:tft_prop:s0
+sys.t2m.tft            u:object_r:tft_prop:s0
+
+persist.sys.is_first_boot            u:object_r:tft_prop:s0
+persist.sys.charge_mode            u:object_r:tft_prop:s0
+
+persist.sys.t2m.debug.         u:object_r:debug_prop:s0

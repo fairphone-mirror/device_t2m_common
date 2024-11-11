@@ -1,0 +1,6 @@
+#+ Common
+get_prop(system_app, vendor_t2m_info_prop)
+get_prop(system_app, vendor_t2m_prop)
+get_prop(system_app, tft_prop)
+#- Common
+
