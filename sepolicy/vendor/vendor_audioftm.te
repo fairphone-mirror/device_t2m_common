@@ -9,3 +9,4 @@ allow vendor_audioftm mnt_user_file:dir { search };
 allow vendor_audioftm mnt_user_file:lnk_file { read };
 allow vendor_audioftm fuse:dir { search write add_name };
 allow vendor_audioftm fuse:file { create write open };
+allow vendor_audioftm vendor_aid_audio_device:chr_file { open read write ioctl };
