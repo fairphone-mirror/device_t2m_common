@@ -41,3 +41,6 @@ endif
 include device/t2m/common/sepolicy/SEPolicy_target.mk
 include vendor/fingerprint/focaltech/sepolicy.mk
 
+ifeq ($(TARGET_BUILD_VARIANT),user)
+PRODUCT_PROPERTY_OVERRIDES += persist.vendor.ssr.restart_level=ALL_ENABLE
+endif
